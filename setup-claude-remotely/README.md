@@ -103,15 +103,11 @@ Running `git clone <repo-url>` over HTTPS will not work for a private repository
 
 ### 3.1 Create an SSH key on the VM
 
-Follow GitHub's guide to [generate a new SSH key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent?platform=linux). The short version:
-
-```bash
-ssh-keygen -t ed25519 -C "claude-vm"
-```
-
-> **Leave the passphrase empty** (press Enter twice). Claude has to be able to use the key without you typing a password.
+Follow GitHub's guide to [generate a new SSH key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent?platform=linux).
 
 ### 3.2 Show the public key
+
+After generating a key, add the public key as a "deploy key" on GitHub. Full instructions [here](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent?platform=linux).
 
 ```bash
 cat ~/.ssh/id_ed25519.pub
