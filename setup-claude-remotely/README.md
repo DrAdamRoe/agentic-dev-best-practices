@@ -190,6 +190,16 @@ You can find the VM's external IP in the Google Cloud Console, in the VM list.
 ![Choosing the folder to open on the VM](vscode-open-folder.png)
 
 ---
+## Authenticate to GitHub for Pull Requests
+This step is necessary in order to allow Claude to make a pull request on your behalf. 
+1. Go to [GitHub's personal access token page](https://github.com/settings/personal-access-tokens/new)
+2. Give the token a name of your choosing and an appropriate expiration date (e.g. 30 or 90 days).
+3. Under "Repository Access", select "only select repositories, and choose the one you are working on.
+4. Under "Permissions", click "+Add Permissions" and select Pull requests. Change it to "Read and Write".
+5. After click OK a few times, you will be able to copy the token.
+6. Now, on the command line on your virtual machine (not within Claude - that could leak your secret!), do the following: `echo '<paste-key-here>' | gh auth login --with-token`. This directs the contents of the `echo` statement (your secret) into the following command, logging you in. 
+
+---
 
 ## How to use this after step 4
 
