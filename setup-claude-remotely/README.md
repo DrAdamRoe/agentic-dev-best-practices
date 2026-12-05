@@ -213,7 +213,7 @@ Once everything is set up, this is the routine each time you want Claude to work
    3. Make sure the VM is running. If it is stopped, start it first.
    4. Click **SSH** next to the VM. A terminal opens in a new browser window.
 
-   (You can also connect from your own terminal with the `ssh` command from step 4.4.)
+   You can also connect from your own terminal with the `ssh` command from step 4.4. or the gcloud cli [instructions](https://docs.cloud.google.com/compute/docs/connect/standard-ssh#gcloud_1), which I find more reliable than the browser-based connection.
 2. Reconnect to the session: `tmux attach -t agent-working-hard`.
 3. Go to your repository folder and run `claude` to give it a task.
 
